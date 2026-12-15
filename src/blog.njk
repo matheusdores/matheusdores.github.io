@@ -1,0 +1,19 @@
+---
+layout: base.njk
+permalink: /blog/
+title: Blog
+description: Posts sobre redes, firewalls, VPN, SD-WAN, segurança e laboratórios.
+---
+<section class="wrap pagina">
+  <h1>Blog</h1>
+  <p class="lead">Documentação dos meus projetos e o que aprendo pelo caminho.</p>
+  <ul class="posts">
+    {% for post in collections.posts %}
+    <li>
+      <a href="{{ post.url }}"><h2>{{ post.data.title }}</h2></a>
+      <p class="meta"><time datetime="{{ post.date | dataISO }}">{{ post.date | dataBR }}</time></p>
+      <p>{{ post.data.resumo }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

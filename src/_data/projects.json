@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Lab FortiGate: SD-WAN + BGP + Zabbix",
+    "category": "redes",
+    "featured": true,
+    "status": "Publicado no GitHub",
+    "summary": "Dois FortiGates independentes (FortiOS 7.2.4), cada um ligado a um ISP MikroTik (RouterOS 7.7) simulado no EVE-NG, com BGP e SD-WAN. O monitoramento de BGP e SD-WAN é feito por Zabbix e Grafana, em uma rede de gerência separada.",
+    "tags": ["FortiGate", "SD-WAN", "BGP", "MikroTik", "EVE-NG", "Zabbix", "Grafana"],
+    "links": [{ "label": "Repositório", "url": "https://github.com/matheusdores/lab-fortigate-sdwan-bgp-zabbix" }]
+  },
+  {
+    "title": "Infraestrutura de rede de um supermercado",
+    "category": "redes",
+    "featured": true,
+    "status": "Em documentação",
+    "summary": "Laboratório em Hyper-V + EVE-NG que simula a rede de um supermercado, com foco em segurança, segmentação, controle de tráfego e disponibilidade. O pfSense é o centro: VLANs, regras de firewall, roteamento, DHCP, NAT, VPN, QoS e filtragem de conteúdo. A rede é segmentada em PDV, VoIP, CFTV, servidores, automação, funcionários, clientes e gerência.",
+    "tags": ["pfSense", "VLAN", "Cisco L2", "Hyper-V", "EVE-NG", "Zentyal", "Squid", "QoS"],
+    "links": []
+  },
+  {
+    "title": "Acesso remoto à LAN atrás de CGNAT",
+    "category": "redes",
+    "featured": true,
+    "status": "Em andamento",
+    "summary": "VPN gratuita e open source para acessar toda uma rede local atrás de um MikroTik com CGNAT, sem contratar VPS e sem abrir portas de entrada no roteador. A solução roda em uma VM Linux no Proxmox e atende notebooks e celulares.",
+    "tags": ["VPN", "CGNAT", "MikroTik", "Proxmox", "Linux"],
+    "links": []
+  },
+  {
+    "title": "SOC Lab com Wazuh",
+    "category": "seguranca",
+    "featured": false,
+    "status": "Ativo",
+    "summary": "SIEM Wazuh monitorando um endpoint Linux e uma máquina Windows 11 com Sysmon. Automações em n8n (webhook e scripts próprios) enviam alertas por Telegram, priorizando severidade e contexto para reduzir ruído.",
+    "tags": ["Wazuh", "SIEM", "Sysmon", "n8n", "Telegram"],
+    "links": []
+  },
+  {
+    "title": "MFA no logon do Windows com privacyIDEA",
+    "category": "seguranca",
+    "featured": false,
+    "status": "Implantado",
+    "summary": "Implantação do privacyIDEA Credential Provider para exigir segundo fator no logon do Windows, instalado por MSI e configurado por chaves de registro. Antes, comparei Keycloak, authentik e privacyIDEA como opções de MFA.",
+    "tags": ["MFA", "privacyIDEA", "Windows", "MSI", "Registro"],
+    "links": []
+  },
+  {
+    "title": "Wazuh Agent em Windows via GPO",
+    "category": "infra",
+    "featured": false,
+    "status": "Em uso",
+    "summary": "Script de implantação do Wazuh Agent por MSI e GPO, com validação da instalação e da versão, endereço do manager, nome do agente baseado no nome da máquina, parâmetros de reconexão e início do serviço WazuhSvc.",
+    "tags": ["Wazuh", "GPO", "MSI", "Windows Server"],
+    "links": []
+  },
+  {
+    "title": "Relatórios de inventário com a API do Tactical RMM",
+    "category": "infra",
+    "featured": false,
+    "status": "Em uso",
+    "summary": "Geração de relatórios de máquinas por cliente e por site a partir da API do Tactical RMM, para apoiar o inventário e a gestão de ativos.",
+    "tags": ["Tactical RMM", "API", "Automação", "GLPI"],
+    "links": []
+  },
+  {
+    "title": "Servidor Proxmox para laboratórios",
+    "category": "infra",
+    "featured": false,
+    "status": "Em andamento",
+    "summary": "Servidor de virtualização montado com foco em custo-benefício, para hospedar pfSense, Wazuh e outras VMs de estudo e servir de base para os demais labs.",
+    "tags": ["Proxmox", "Virtualização", "pfSense", "Linux"],
+    "links": []
+  }
+]

@@ -1,0 +1,91 @@
+{
+  "role": "Estagiário de Segurança da Informação e Infraestrutura",
+  "company": "ESDI",
+  "period": "abr/2026 – dez/2026",
+  "certs": [
+    {
+      "name": "CCNA",
+      "detail": "Cisco · nov/2026"
+    },
+    {
+      "name": "Fortinet NSE 4",
+      "detail": "FortiGate Administrator · set/2026"
+    },
+    {
+      "name": "Fortinet NSE 6",
+      "detail": "FortiManager · out/2026"
+    },
+    {
+      "name": "Fortinet NSE 1, 2 e 3",
+      "detail": "Também com FCF e FCA"
+    }
+  ],
+  "experience": [
+    "Atendo 10 clientes, com diversas VPNs e 3 a 4 ambientes de SD-WAN em operação.",
+    "Implantei o Wazuh Agent em Windows por GPO/MSI e o MFA no logon do Windows com privacyIDEA.",
+    "Automatizei relatórios de inventário com a API do Tactical RMM e organizo ativos no GLPI.",
+    "Uso FortiGate no trabalho e no laboratório."
+  ],
+  "education": [
+    {
+      "title": "Bacharelado em Sistemas de Informação",
+      "place": "UNISUAM",
+      "when": "previsão 2030"
+    },
+    {
+      "title": "Técnico em Informática",
+      "place": "UNICORP",
+      "when": "conclusão prevista dez/2026"
+    },
+    {
+      "title": "Técnico em Análise e Desenvolvimento de Sistemas",
+      "place": "Estácio de Sá",
+      "when": "concluído em 2025"
+    }
+  ],
+  "skills": [
+    {
+      "group": "Redes e firewall",
+      "items": [
+        "FortiGate / FortiOS",
+        "FortiManager",
+        "SD-WAN",
+        "BGP",
+        "VPN IPsec",
+        "pfSense",
+        "Cisco (VLAN, switching)",
+        "MikroTik"
+      ]
+    },
+    {
+      "group": "Segurança",
+      "items": [
+        "Wazuh / SIEM",
+        "Sysmon",
+        "MFA (privacyIDEA, Keycloak)",
+        "Endpoint security",
+        "LGPD"
+      ]
+    },
+    {
+      "group": "Infra e automação",
+      "items": [
+        "Windows Server / GPO",
+        "Linux",
+        "Proxmox",
+        "Hyper-V",
+        "EVE-NG / GNS3",
+        "Zabbix / Grafana",
+        "n8n"
+      ]
+    },
+    {
+      "group": "Em estudo e próximos passos",
+      "items": [
+        "Palo Alto (firewalls)",
+        "Fortinet FCP",
+        "CompTIA Security+"
+      ]
+    }
+  ]
+}

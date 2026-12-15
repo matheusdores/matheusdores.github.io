@@ -1,0 +1,31 @@
+---
+layout: base.njk
+permalink: /projetos/
+title: Projetos
+description: Laboratórios e projetos de redes, firewalls, VPN, SD-WAN e segurança.
+---
+<section class="wrap pagina">
+  <h1>Projetos</h1>
+  <p class="lead">Labs e trabalhos de redes, segurança e infraestrutura. Cada um vai ganhar um post no blog com o passo a passo.</p>
+  <div class="filtros" role="group" aria-label="Filtrar por área">
+    <button class="filtro ativo" data-f="todos">Todos</button>
+    <button class="filtro" data-f="redes">Redes e firewall</button>
+    <button class="filtro" data-f="seguranca">Segurança</button>
+    <button class="filtro" data-f="infra">Infra e automação</button>
+  </div>
+  <div class="grade duas-col" id="lista">
+    {% for p in projects %}{% include "card-projeto.njk" %}{% endfor %}
+  </div>
+</section>
+<script>
+  document.querySelectorAll('.filtro').forEach(function (b) {
+    b.addEventListener('click', function () {
+      document.querySelectorAll('.filtro').forEach(function (x) { x.classList.remove('ativo'); });
+      b.classList.add('ativo');
+      var f = b.dataset.f;
+      document.querySelectorAll('#lista .projeto').forEach(function (c) {
+        c.hidden = !(f === 'todos' || c.dataset.cat === f);
+      });
+    });
+  });
+</script>

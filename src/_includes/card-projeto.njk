@@ -1,0 +1,9 @@
+<article class="card projeto" data-cat="{{ p.category }}">
+  <div class="card-topo">
+    <h3>{{ p.title }}</h3>
+    <span class="status">{{ p.status }}</span>
+  </div>
+  <p>{{ p.summary }}</p>
+  <ul class="chips">{% for t in p.tags %}<li class="chip">{{ t }}</li>{% endfor %}</ul>
+  {% if p.links.length %}<p class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }} →</a>{% endfor %}</p>{% endif %}
+</article>

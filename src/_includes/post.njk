@@ -1,0 +1,11 @@
+---
+layout: base.njk
+---
+<article class="wrap leitura">
+  <p class="voltar"><a href="/blog/">← Blog</a></p>
+  <h1>{{ title }}</h1>
+  <p class="meta"><time datetime="{{ page.date | dataISO }}">{{ page.date | dataBR }}</time>
+    {% for t in tags %}<span class="chip">{{ t }}</span>{% endfor %}
+  </p>
+  <div class="prosa">{{ content | safe }}</div>
+</article>
