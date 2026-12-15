@@ -1,7 +1,7 @@
 {
   "role": "Segurança de Redes e Monitoramento",
   "company": "",
-  "period": "Estágio · abr/2026 – dez/2026",
+  "period": "abr/2026 – atual",
   "certs": [
     {
       "name": "CCNA",
@@ -101,17 +101,14 @@
   "pitch": "Atuo com administração de ambientes Fortinet, VPN, SD-WAN, monitoramento e análise de eventos de segurança. Certificado Cisco CCNA, Fortinet NSE 4 (FortiOS 7.6) e NSE 6 (FortiManager 7.6).",
   "pilares": [
     {
-      "n": "01",
       "titulo": "Fortinet na prática",
-      "texto": "NSE 4 e NSE 6, com FortiGate e FortiManager em 10 clientes: firewall, NAT, VIP, VPN IPsec/SSL e SD-WAN com failover."
+      "texto": "NSE 4 e NSE 6, com FortiGate e FortiManager em produção: firewall, NAT, VIP, VPN IPsec e SSL e SD-WAN com failover."
     },
     {
-      "n": "02",
       "titulo": "Monitoramento e SIEM",
-      "texto": "Mais de 100 endpoints no Wazuh, triagem de cerca de 10 alertas por dia, análise de vulnerabilidades e Zabbix para disponibilidade."
+      "texto": "Endpoints monitorados no Wazuh, triagem diária de alertas, análise de vulnerabilidades e Zabbix para disponibilidade."
     },
     {
-      "n": "03",
       "titulo": "Labs com evidências",
       "texto": "Laboratórios documentados mostrando o que funciona e o que ainda estou validando, no GitHub e no blog."
     }

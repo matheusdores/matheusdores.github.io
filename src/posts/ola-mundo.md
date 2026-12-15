@@ -4,7 +4,7 @@ date: 2026-12-15
 resumo: Onde vou documentar meus laboratórios de redes e segurança, e como pretendo organizar cada projeto.
 tags: [Blog]
 ---
-Passei o ano de 2026 aprendendo redes e segurança na prática: no estágio e em laboratórios que monto por conta própria. Quase tudo isso ficou espalhado em anotações, repositórios e prints.
+Passei o ano de 2026 aprendendo redes e segurança na prática: no trabalho e em laboratórios que monto por conta própria. Quase tudo isso ficou espalhado em anotações, repositórios e prints.
 
 Este blog existe para reunir esse material em um só lugar. Cada projeto da aba [Projetos](/projetos/) vai ganhar um post com:
 
