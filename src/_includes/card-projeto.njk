@@ -1,13 +1,11 @@
-<article class="janela projeto" data-cat="{{ p.category }}">
-  <div class="janela-barra">
-    <span class="pontos" aria-hidden="true"><i></i><i></i><i></i></span>
-    <span class="arquivo">{{ p.file }}</span>
+{% set cats = { "redes": "Redes", "seguranca": "Segurança", "infra": "Infra" } %}
+<article class="hud projeto" data-cat="{{ p.category }}">
+  <div class="projeto-topo">
+    <span class="cat">{{ cats[p.category] }}</span>
     <span class="status">{{ p.status }}</span>
   </div>
-  <div class="janela-corpo">
-    <h3>{{ p.title }}</h3>
-    <p>{{ p.summary }}</p>
-    <ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
-    {% if p.links.length %}<p class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }} ↗</a>{% endfor %}</p>{% endif %}
-  </div>
+  <h3>{{ p.title }}</h3>
+  <p>{{ p.summary }}</p>
+  <ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+  {% if p.links.length %}<p class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }} ↗</a>{% endfor %}</p>{% endif %}
 </article>

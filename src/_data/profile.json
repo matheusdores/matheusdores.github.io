@@ -97,5 +97,23 @@
     "Fortinet NSE 1, 2 e 3",
     "FCF",
     "FCA"
+  ],
+  "pitch": "Estagiário de Segurança da Informação e Infraestrutura na ESDI, atendo 10 clientes com diversas VPNs e 3 a 4 ambientes de SD-WAN. Sou certificado CCNA, Fortinet NSE 4 e NSE 6 FortiManager, e valido o que aprendo em laboratórios próprios com FortiGate, BGP, SD-WAN e monitoramento. Busco minha próxima oportunidade em redes e cibersegurança.",
+  "pilares": [
+    {
+      "n": "01",
+      "titulo": "Fortinet na prática",
+      "texto": "NSE 4 e NSE 6 FortiManager, com FortiGate no trabalho e em laboratório: SD-WAN, BGP e VPN."
+    },
+    {
+      "n": "02",
+      "titulo": "Operação real",
+      "texto": "10 clientes, diversas VPNs e 3 a 4 ambientes SD-WAN no dia a dia, além de Wazuh, MFA e inventário de ativos."
+    },
+    {
+      "n": "03",
+      "titulo": "Labs documentados",
+      "texto": "Projetos publicados no GitHub e no blog, com topologia, versões e endereçamento descritos."
+    }
   ]
 }

@@ -3,26 +3,29 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#04060b">
+  <meta name="theme-color" content="#03050a">
   <title>{% if title %}{{ title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ description or site.description }}">
   <meta property="og:title" content="{% if title %}{{ title }} · {% endif %}{{ site.title }}">
   <meta property="og:description" content="{{ description or site.description }}">
   <meta property="og:image" content="{{ site.url }}{{ site.foto }}">
   <meta property="og:type" content="website">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2304060b'/%3E%3Cpath d='M8 21l6-5-6-5' fill='none' stroke='%233b82ff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M17 22h8' stroke='%233b82ff' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2303050a'/%3E%3Cpath d='M16 5l9 3v7c0 5.5-3.6 9.5-9 12-5.4-2.5-9-6.5-9-12V8z' fill='none' stroke='%233b82ff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="/assets/style.css">
 </head>
 <body>
   <a class="skip" href="#conteudo">Ir para o conteúdo</a>
   <header class="topo">
     <div class="wrap topo-in">
-      <a class="marca" href="/"><span class="prompt">~/</span>{{ site.short }}<span class="cursor" aria-hidden="true"></span></a>
+      <a class="marca" href="/" aria-label="Início">
+        <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true"><path d="M16 3l11 4v8c0 6.6-4.4 11.4-11 14C9.4 26.4 5 21.6 5 15V7z" fill="rgba(59,130,255,.12)" stroke="#3b82ff" stroke-width="2" stroke-linejoin="round"/><path d="M11 15.5l3.4 3.4L21 12.5" fill="none" stroke="#9cc4ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <span>MATHEUS <b>DÔRES</b></span>
+      </a>
       <nav aria-label="Principal">
-        <a href="/" {% if page.url == "/" %}aria-current="page"{% endif %}>início</a>
-        <a href="/projetos/" {% if page.url == "/projetos/" %}aria-current="page"{% endif %}>projetos</a>
-        <a href="/blog/" {% if page.url == "/blog/" or page.url.startsWith("/posts/") %}aria-current="page"{% endif %}>blog</a>
-        <a href="/#contato">contato</a>
+        <a href="/" {% if page.url == "/" %}aria-current="page"{% endif %}>Início</a>
+        <a href="/projetos/" {% if page.url == "/projetos/" %}aria-current="page"{% endif %}>Projetos</a>
+        <a href="/blog/" {% if page.url == "/blog/" or page.url.startsWith("/posts/") %}aria-current="page"{% endif %}>Blog</a>
+        <a href="/#contato" class="nav-cta">Contato</a>
       </nav>
     </div>
   </header>
@@ -33,9 +36,9 @@
     <div class="wrap rodape-in">
       <span>© {% ano %} {{ site.name }} · {{ site.location }}</span>
       <span class="rodape-links">
-        <a href="{{ site.github }}">github</a>
-        <a href="{{ site.linkedin }}">linkedin</a>
-        <a href="mailto:{{ site.email }}">e-mail</a>
+        <a href="{{ site.github }}">GitHub</a>
+        <a href="{{ site.linkedin }}">LinkedIn</a>
+        <a href="mailto:{{ site.email }}">E-mail</a>
       </span>
     </div>
   </footer>
