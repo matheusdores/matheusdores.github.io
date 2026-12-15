@@ -6,9 +6,9 @@ permalink: /
   <canvas id="rede" aria-hidden="true"></canvas>
   <div class="wrap hero-in">
     <div class="hero-texto">
-      <p class="selo r1"><span class="led"></span>Online · aberto a oportunidades</p>
+      <p class="selo r1"><span class="led"></span>Online · aberto a oportunidades em redes e segurança</p>
       <h1 class="r2"><span class="h1-pre">Matheus</span> Dôres</h1>
-      <p class="papel r3"><b>Network Security</b><i></i>Firewalls<i></i>VPN<i></i>SD-WAN<i></i>BGP</p>
+      <p class="papel r3"><b>Network Security</b><i></i>Firewalls<i></i>VPN<i></i>SD-WAN<i></i>SIEM</p>
       <p class="pitch r4">{{ profile.pitch }}</p>
       <p class="acoes r5">
         <a class="btn primario" href="mailto:{{ site.email }}">Fale comigo</a>
@@ -28,10 +28,10 @@ permalink: /
 
 <section class="faixa">
   <div class="wrap faixa-in">
-    <div><b>10</b><span>clientes atendidos</span></div>
-    <div><b>3–4</b><span>ambientes SD-WAN</span></div>
-    <div><b>VPNs</b><span>diversas em operação</span></div>
-    <div><b>3</b><span>certificações em redes</span></div>
+    <div><b>10</b><span>clientes Fortinet</span></div>
+    <div><b>100+</b><span>endpoints no Wazuh</span></div>
+    <div><b>~10</b><span>alertas triados por dia</span></div>
+    <div><b>1 sem → 1 dia</b><span>relatórios automatizados</span></div>
   </div>
 </section>
 
@@ -79,8 +79,10 @@ permalink: /
       <h2>Na <em>linha de frente</em></h2>
       <div class="hud exp">
         <div class="exp-topo"><h3>{{ profile.role }}</h3><span class="status">{{ profile.period }}</span></div>
-        <p class="empresa">{{ profile.company }}</p>
+                <p class="subtit">No dia a dia</p>
         <ul class="lista">{% for e in profile.experience %}<li>{{ e }}</li>{% endfor %}</ul>
+        <p class="subtit">Fora do trabalho</p>
+        <p class="fora">{{ profile.fora }}</p>
       </div>
     </div>
     <div>
@@ -127,7 +129,7 @@ permalink: /
   <div class="wrap">
     <p class="rotulo">Contato</p>
     <h2>Vamos <em>conversar</em></h2>
-    <p class="lead">Busco oportunidades em redes e cibersegurança: firewall, VPN e SD-WAN.</p>
+    <p class="lead">Aberto a oportunidades em redes e segurança da informação.</p>
     <div class="contatos">
       <a class="hud contato-item" href="mailto:{{ site.email }}"><span>E-mail</span><b>{{ site.email }}</b></a>
       <a class="hud contato-item" href="{{ site.linkedin }}"><span>LinkedIn</span><b>linkedin.com/in/matheusdores</b></a>

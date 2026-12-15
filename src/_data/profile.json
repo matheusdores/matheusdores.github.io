@@ -1,6 +1,6 @@
 {
-  "role": "Segurança da Informação e Infraestrutura",
-  "company": "ESDI",
+  "role": "Segurança de Redes e Monitoramento",
+  "company": "",
   "period": "Estágio · abr/2026 – dez/2026",
   "certs": [
     {
@@ -13,23 +13,25 @@
     {
       "name": "NSE 4",
       "issuer": "Fortinet",
-      "detail": "FortiGate Administrator",
+      "detail": "FortiOS 7.6",
       "when": "set/2026",
       "img": "/assets/img/nse4.png"
     },
     {
       "name": "NSE 6",
       "issuer": "Fortinet",
-      "detail": "FortiManager",
+      "detail": "FortiManager 7.6",
       "when": "out/2026",
       "img": "/assets/img/nse6.png"
     }
   ],
   "experience": [
-    "Atendo 10 clientes, com diversas VPNs e 3 a 4 ambientes de SD-WAN em operação.",
-    "Implantei o Wazuh Agent em Windows por GPO/MSI e o MFA no logon do Windows com privacyIDEA.",
-    "Automatizei relatórios de inventário com a API do Tactical RMM e organizo ativos no GLPI.",
-    "Uso FortiGate no trabalho e no laboratório."
+    "Administro e monitoro ambientes Fortinet (FortiGate e FortiManager) de 10 clientes, com políticas de firewall, NAT, VIP e VPN.",
+    "Implantei do zero 2 firewalls FortiGate em novos ambientes, com configuração e entrega ao cliente.",
+    "Configuro e faço troubleshooting de VPNs (IPsec e SSL VPN) e de ambientes SD-WAN com links de rádio e fibra e failover automático.",
+    "Monitoro mais de 100 endpoints no Wazuh (SIEM), com triagem de cerca de 10 alertas por dia e análise de vulnerabilidades.",
+    "Acompanho disponibilidade e desempenho no Zabbix e administro Active Directory e GPO.",
+    "Automatizei relatórios de inventário via API do Tactical RMM, reduzindo tarefas de cerca de 1 semana para 1 dia."
   ],
   "education": [
     {
@@ -52,44 +54,42 @@
     {
       "group": "Redes e firewall",
       "items": [
-        "FortiGate / FortiOS",
+        "FortiGate",
         "FortiManager",
         "SD-WAN",
-        "BGP",
         "VPN IPsec",
-        "pfSense",
-        "Cisco (VLAN, switching)",
-        "MikroTik"
+        "SSL VPN",
+        "Cisco",
+        "MikroTik",
+        "OSPF",
+        "VLAN",
+        "STP",
+        "HSRP",
+        "NAT"
       ]
     },
     {
-      "group": "Segurança",
+      "group": "Monitoramento e segurança",
       "items": [
-        "Wazuh / SIEM",
-        "Sysmon",
-        "MFA (privacyIDEA, Keycloak)",
-        "Endpoint security",
-        "LGPD"
+        "Wazuh (SIEM)",
+        "Zabbix",
+        "Análise de vulnerabilidades"
       ]
     },
     {
-      "group": "Infra e automação",
+      "group": "Infra",
       "items": [
-        "Windows Server / GPO",
+        "Active Directory",
+        "Windows Server",
+        "GPO",
         "Linux",
-        "Proxmox",
-        "Hyper-V",
-        "EVE-NG / GNS3",
-        "Zabbix / Grafana",
-        "n8n"
+        "Proxmox"
       ]
     },
     {
-      "group": "Em estudo e próximos passos",
+      "group": "Em estudo",
       "items": [
-        "Palo Alto (firewalls)",
-        "Fortinet FCP",
-        "CompTIA Security+"
+        "Palo Alto"
       ]
     }
   ],
@@ -98,22 +98,23 @@
     "FCF",
     "FCA"
   ],
-  "pitch": "Atuo com segurança de redes e infraestrutura na ESDI, onde atendo 10 clientes com diversas VPNs e 3 a 4 ambientes de SD-WAN. Sou certificado CCNA, Fortinet NSE 4 e NSE 6 FortiManager, e valido cada solução em laboratórios próprios com FortiGate, BGP, SD-WAN e monitoramento. Busco minha próxima oportunidade em redes e cibersegurança.",
+  "pitch": "Atuo com administração de ambientes Fortinet, VPN, SD-WAN, monitoramento e análise de eventos de segurança. Certificado Cisco CCNA, Fortinet NSE 4 (FortiOS 7.6) e NSE 6 (FortiManager 7.6).",
   "pilares": [
     {
       "n": "01",
       "titulo": "Fortinet na prática",
-      "texto": "NSE 4 e NSE 6 FortiManager, com FortiGate no trabalho e em laboratório: SD-WAN, BGP e VPN."
+      "texto": "NSE 4 e NSE 6, com FortiGate e FortiManager em 10 clientes: firewall, NAT, VIP, VPN IPsec/SSL e SD-WAN com failover."
     },
     {
       "n": "02",
-      "titulo": "Operação real",
-      "texto": "10 clientes, diversas VPNs e 3 a 4 ambientes SD-WAN no dia a dia, além de Wazuh, MFA e inventário de ativos."
+      "titulo": "Monitoramento e SIEM",
+      "texto": "Mais de 100 endpoints no Wazuh, triagem de cerca de 10 alertas por dia, análise de vulnerabilidades e Zabbix para disponibilidade."
     },
     {
       "n": "03",
-      "titulo": "Labs documentados",
-      "texto": "Projetos publicados no GitHub e no blog, com topologia, versões e endereçamento descritos."
+      "titulo": "Labs com evidências",
+      "texto": "Laboratórios documentados mostrando o que funciona e o que ainda estou validando, no GitHub e no blog."
     }
-  ]
+  ],
+  "fora": "Mantenho laboratórios com FortiGate, FortiManager e switches Cisco (VLANs, OSPF, HSRP, NAT, SD-WAN) e um SOC home lab com Wazuh, documentados com evidências do que funciona e do que ainda estou validando."
 }

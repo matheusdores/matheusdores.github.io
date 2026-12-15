@@ -1,14 +1,13 @@
 [
   {
-    "title": "Lab FortiGate: SD-WAN + BGP + Zabbix",
+    "title": "Lab FortiGate: SD-WAN + Zabbix",
     "category": "redes",
     "featured": true,
     "status": "Publicado no GitHub",
-    "summary": "Dois FortiGates independentes (FortiOS 7.2.4), cada um ligado a um ISP MikroTik (RouterOS 7.7) simulado no EVE-NG, com BGP e SD-WAN. O monitoramento de BGP e SD-WAN é feito por Zabbix e Grafana, em uma rede de gerência separada.",
+    "summary": "Dois FortiGates independentes (FortiOS 7.2.4), cada um ligado a um ISP MikroTik (RouterOS 7.7) simulado no EVE-NG, com SD-WAN. O monitoramento do SD-WAN é feito por Zabbix e Grafana, em uma rede de gerência separada.",
     "tags": [
       "FortiGate",
       "SD-WAN",
-      "BGP",
       "MikroTik",
       "EVE-NG",
       "Zabbix",

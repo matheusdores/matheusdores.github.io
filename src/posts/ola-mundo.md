@@ -15,4 +15,4 @@ Este blog existe para reunir esse material em um só lugar. Cada projeto da aba 
 
 Meu foco é **Network Security**: FortiGate, firewalls, VPN e SD-WAN. Também escrevo sobre monitoramento e segurança de endpoints, que aparecem nos meus labs.
 
-O primeiro projeto documentado é o [lab de FortiGate com SD-WAN, BGP e Zabbix](/posts/lab-fortigate-sdwan-bgp-zabbix/).
+O primeiro projeto documentado é o [lab de FortiGate com SD-WAN e Zabbix](/posts/lab-fortigate-sdwan-zabbix/).
