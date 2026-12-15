@@ -1,5 +1,5 @@
 {
-  "role": "Segurança de Redes e Monitoramento",
+  "role": "Segurança da Informação e Redes",
   "company": "",
   "period": "abr/2026 – atual",
   "certs": [
@@ -98,7 +98,7 @@
     "FCF",
     "FCA"
   ],
-  "pitch": "Atuo com administração de ambientes Fortinet, VPN, SD-WAN, monitoramento e análise de eventos de segurança. Certificado Cisco CCNA, Fortinet NSE 4 (FortiOS 7.6) e NSE 6 (FortiManager 7.6).",
+  "pitch": "Profissional de segurança da informação com atuação em redes Fortinet, monitoramento e análise de eventos de segurança. Certificado Cisco CCNA, Fortinet NSE 4 (FortiOS 7.6) e NSE 6 (FortiManager 7.6).",
   "pilares": [
     {
       "titulo": "Fortinet na prática",
