@@ -1,7 +1,7 @@
 {
-  "role": "Estagiário de Segurança da Informação e Infraestrutura",
+  "role": "Segurança da Informação e Infraestrutura",
   "company": "ESDI",
-  "period": "abr/2026 – dez/2026",
+  "period": "Estágio · abr/2026 – dez/2026",
   "certs": [
     {
       "name": "CCNA",
@@ -98,7 +98,7 @@
     "FCF",
     "FCA"
   ],
-  "pitch": "Estagiário de Segurança da Informação e Infraestrutura na ESDI, atendo 10 clientes com diversas VPNs e 3 a 4 ambientes de SD-WAN. Sou certificado CCNA, Fortinet NSE 4 e NSE 6 FortiManager, e valido o que aprendo em laboratórios próprios com FortiGate, BGP, SD-WAN e monitoramento. Busco minha próxima oportunidade em redes e cibersegurança.",
+  "pitch": "Atuo com segurança de redes e infraestrutura na ESDI, onde atendo 10 clientes com diversas VPNs e 3 a 4 ambientes de SD-WAN. Sou certificado CCNA, Fortinet NSE 4 e NSE 6 FortiManager, e valido cada solução em laboratórios próprios com FortiGate, BGP, SD-WAN e monitoramento. Busco minha próxima oportunidade em redes e cibersegurança.",
   "pilares": [
     {
       "n": "01",

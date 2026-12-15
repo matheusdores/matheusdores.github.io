@@ -18,18 +18,10 @@ permalink: /
       </p>
     </div>
     <figure class="retrato r3">
-      <div class="disco"></div>
-      <div class="radar"></div>
-      <svg class="anel" viewBox="0 0 400 400" aria-hidden="true">
-        <g class="anel-a"><circle cx="200" cy="200" r="192" fill="none" stroke="rgba(59,130,255,.55)" stroke-width="1.2" stroke-dasharray="1.5 9"/><circle cx="200" cy="200" r="178" fill="none" stroke="rgba(59,130,255,.9)" stroke-width="2" stroke-dasharray="90 60 30 80"/></g>
-        <g class="anel-b"><circle cx="200" cy="200" r="160" fill="none" stroke="rgba(134,182,255,.35)" stroke-width="1" stroke-dasharray="4 6"/></g>
-      </svg>
-      <img src="{{ site.fotoHero }}" alt="Foto de {{ site.name }}" width="720" height="720">
-      <span class="tag-flut t1">FortiGate</span>
-      <span class="tag-flut t2">SD-WAN</span>
-      <span class="tag-flut t3">BGP</span>
-      <span class="tag-flut t4">VPN</span>
-      <figcaption><b>{{ site.name }}</b><span>CCNA · NSE 4 · NSE 6</span></figcaption>
+      <div class="quadro">
+        <img src="{{ site.fotoHero }}" alt="Foto de {{ site.name }}" width="720" height="720">
+      </div>
+      <figcaption><b>{{ site.name }}</b><span>Segurança de Redes · Fortinet · Cisco</span></figcaption>
     </figure>
   </div>
 </section>
@@ -65,7 +57,7 @@ permalink: /
     <h2>Credenciais <em>Cisco e Fortinet</em></h2>
     <div class="badges">
       {% for c in profile.certs %}
-      <div class="hud badge">
+      <div class="badge">
         <img src="{{ c.img }}" alt="Badge {{ c.issuer }} {{ c.name }}" width="140" height="140" loading="lazy">
         <div>
           <span class="emissor">{{ c.issuer }}</span>
