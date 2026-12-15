@@ -7,12 +7,12 @@ description: Laboratórios e projetos de redes, firewalls, VPN, SD-WAN e seguran
 <section class="wrap pagina">
   <p class="rotulo">Projetos</p>
   <h1>Laboratórios <em>e projetos</em></h1>
-  <p class="lead">Labs e trabalhos de redes, segurança e infraestrutura. Cada um vai ganhar um post no blog com o passo a passo.</p>
+  <p class="lead">Laboratórios de Fortinet, redes e SOC, cada um com repositório e documentação no GitHub.</p>
   <div class="filtros" role="group" aria-label="Filtrar por área">
     <button class="filtro ativo" data-f="todos">Todos</button>
+    <button class="filtro" data-f="fortinet">Fortinet</button>
     <button class="filtro" data-f="redes">Redes</button>
-    <button class="filtro" data-f="seguranca">Segurança</button>
-    <button class="filtro" data-f="infra">Infra</button>
+    <button class="filtro" data-f="soc">SOC</button>
   </div>
   <div class="grade-proj" id="lista">
     {% for p in projects %}{% include "card-projeto.njk" %}{% endfor %}
