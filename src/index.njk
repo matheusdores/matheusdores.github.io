@@ -3,65 +3,92 @@ layout: base.njk
 permalink: /
 ---
 <section class="hero">
-  <div class="wrap">
-    <p class="eyebrow">{{ site.location }}</p>
-    <h1>Olá, eu sou o <span class="dest">{{ site.name }}</span>.<br>{{ site.tagline }}.</h1>
-    <p class="lead">{{ profile.role }} na {{ profile.company }}. Meu foco é <strong>Network Security</strong>: Fortinet/FortiGate, firewalls, VPN, SD-WAN e segurança de redes. Construo laboratórios para praticar e documento tudo aqui.</p>
-    <p class="acoes">
-      <a class="btn primario" href="/projetos/">Ver projetos</a>
-      <a class="btn" href="{{ site.github }}">GitHub</a>
-      {% if site.linkedin %}<a class="btn" href="{{ site.linkedin }}">LinkedIn</a>{% endif %}
-      {% if site.curriculo %}<a class="btn" href="{{ site.curriculo }}">Currículo (PDF)</a>{% endif %}
-    </p>
+  <canvas id="rede" aria-hidden="true"></canvas>
+  <div class="wrap hero-in">
+    <div class="hero-texto">
+      <p class="aberto"><span class="led"></span>aberto a oportunidades · {{ site.location }}</p>
+      <div class="term" aria-label="Apresentação">
+        <p class="linha l1"><span class="prompt">$</span> whoami</p>
+        <h1 class="linha l2">{{ site.name }}</h1>
+        <p class="linha l3"><span class="prompt">$</span> cat foco.txt</p>
+        <p class="foco linha l4"><b>{{ site.tagline }}</b> · firewalls · VPN · SD-WAN · BGP</p>
+        <p class="linha l5"><span class="prompt">$</span> cat cargo.txt</p>
+        <p class="cargo linha l6">{{ profile.role }} @ {{ profile.company }}</p>
+        <p class="linha l7"><span class="prompt">$</span> <span class="cursor" aria-hidden="true"></span></p>
+      </div>
+      <p class="acoes">
+        <a class="btn primario" href="/projetos/">ver projetos</a>
+        <a class="btn" href="{{ site.github }}">github</a>
+        <a class="btn" href="{{ site.linkedin }}">linkedin</a>
+        <a class="btn" href="mailto:{{ site.email }}">e-mail</a>
+      </p>
+    </div>
+    <figure class="retrato">
+      <div class="moldura">
+        <span class="canto c1"></span><span class="canto c2"></span><span class="canto c3"></span><span class="canto c4"></span>
+        <img src="{{ site.foto }}" alt="Foto de {{ site.name }}" width="360" height="360">
+      </div>
+      <figcaption>id: matheusdores<br>status: online</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="faixa">
+  <div class="wrap faixa-in">
+    <div><b>10</b><span>clientes atendidos</span></div>
+    <div><b>3–4</b><span>ambientes SD-WAN</span></div>
+    <div><b>VPNs</b><span>diversas em operação</span></div>
+    <div><b>CCNA · NSE 4/6</b><span>certificações</span></div>
   </div>
 </section>
 
 <section class="secao" id="certificacoes">
   <div class="wrap">
-    <h2>Certificações</h2>
-    <div class="grade quatro">
+    <h2><span class="num">01</span> certificações</h2>
+    <div class="badges">
       {% for c in profile.certs %}
-      <div class="card cert"><strong>{{ c.name }}</strong><span>{{ c.detail }}</span></div>
+      <div class="badge">
+        <img src="{{ c.img }}" alt="Badge {{ c.issuer }} {{ c.name }}" width="96" height="96" loading="lazy">
+        <div><strong>{{ c.issuer }} {{ c.name }}</strong><span>{{ c.detail }}</span><em>{{ c.when }}</em></div>
+      </div>
       {% endfor %}
     </div>
+    <ul class="tags extra">{% for o in profile.outras_certs %}<li>{{ o }}</li>{% endfor %}</ul>
   </div>
 </section>
 
 <section class="secao" id="experiencia">
   <div class="wrap duas">
     <div>
-      <h2>Experiência</h2>
-      <div class="card">
-        <div class="card-topo">
+      <h2><span class="num">02</span> experiência</h2>
+      <div class="janela">
+        <div class="janela-barra"><span class="pontos" aria-hidden="true"><i></i><i></i><i></i></span><span class="arquivo">{{ profile.company | lower }}.log</span><span class="status">{{ profile.period }}</span></div>
+        <div class="janela-corpo">
           <h3>{{ profile.role }}</h3>
-          <span class="status">{{ profile.period }}</span>
+          <ul class="lista">{% for e in profile.experience %}<li>{{ e }}</li>{% endfor %}</ul>
         </div>
-        <p class="muted">{{ profile.company }}</p>
-        <ul class="lista">{% for e in profile.experience %}<li>{{ e }}</li>{% endfor %}</ul>
       </div>
     </div>
     <div>
-      <h2>Formação</h2>
-      <div class="card">
-        <ul class="lista sem-marca">
-          {% for ed in profile.education %}
-          <li><strong>{{ ed.title }}</strong><br><span class="muted">{{ ed.place }} · {{ ed.when }}</span></li>
-          {% endfor %}
-        </ul>
-        <p class="muted pequeno">Inglês técnico para leitura de documentação oficial, logs e materiais de redes e cibersegurança.</p>
-      </div>
+      <h2><span class="num">03</span> formação</h2>
+      <ol class="trilha">
+        {% for ed in profile.education %}
+        <li><strong>{{ ed.title }}</strong><span>{{ ed.place }} · {{ ed.when }}</span></li>
+        {% endfor %}
+      </ol>
+      <p class="nota">Inglês técnico: leitura de documentação oficial, logs e materiais de redes e cibersegurança.</p>
     </div>
   </div>
 </section>
 
 <section class="secao" id="skills">
   <div class="wrap">
-    <h2>Tecnologias</h2>
-    <div class="grade duas-col">
+    <h2><span class="num">04</span> stack</h2>
+    <div class="stack">
       {% for g in profile.skills %}
-      <div class="card">
+      <div class="stack-grupo">
         <h3>{{ g.group }}</h3>
-        <ul class="chips">{% for i in g.items %}<li class="chip">{{ i }}</li>{% endfor %}</ul>
+        <ul class="tags">{% for i in g.items %}<li>{{ i }}</li>{% endfor %}</ul>
       </div>
       {% endfor %}
     </div>
@@ -70,8 +97,8 @@ permalink: /
 
 <section class="secao" id="destaques">
   <div class="wrap">
-    <div class="linha-titulo"><h2>Projetos em destaque</h2><a href="/projetos/">Ver todos →</a></div>
-    <div class="grade tres">
+    <div class="linha-titulo"><h2><span class="num">05</span> projetos em destaque</h2><a href="/projetos/">ver todos →</a></div>
+    <div class="trilho">
       {% for p in projects %}{% if p.featured %}{% include "card-projeto.njk" %}{% endif %}{% endfor %}
     </div>
   </div>
@@ -79,12 +106,13 @@ permalink: /
 
 <section class="secao contato" id="contato">
   <div class="wrap">
-    <h2>Vamos conversar</h2>
-    <p class="lead">Estou em busca de oportunidades em redes e cibersegurança (firewall, VPN, SD-WAN).</p>
-    <p class="acoes">
-      {% if site.email %}<a class="btn primario" href="mailto:{{ site.email }}">{{ site.email }}</a>{% endif %}
-      {% if site.linkedin %}<a class="btn {% if not site.email %}primario{% endif %}" href="{{ site.linkedin }}">LinkedIn</a>{% endif %}
-      <a class="btn {% if not site.email and not site.linkedin %}primario{% endif %}" href="{{ site.github }}">GitHub</a>
-    </p>
+    <h2><span class="num">06</span> contato</h2>
+    <p class="lead">Busco oportunidades em redes e cibersegurança: firewall, VPN e SD-WAN.</p>
+    <ul class="contatos">
+      <li><span>github</span><a href="{{ site.github }}">github.com/matheusdores</a></li>
+      <li><span>linkedin</span><a href="{{ site.linkedin }}">linkedin.com/in/matheusdores</a></li>
+      <li><span>e-mail</span><a href="mailto:{{ site.email }}">{{ site.email }}</a></li>
+    </ul>
   </div>
 </section>
+<script src="/assets/rede.js" defer></script>

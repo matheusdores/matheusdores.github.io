@@ -1,9 +1,13 @@
-<article class="card projeto" data-cat="{{ p.category }}">
-  <div class="card-topo">
-    <h3>{{ p.title }}</h3>
+<article class="janela projeto" data-cat="{{ p.category }}">
+  <div class="janela-barra">
+    <span class="pontos" aria-hidden="true"><i></i><i></i><i></i></span>
+    <span class="arquivo">{{ p.file }}</span>
     <span class="status">{{ p.status }}</span>
   </div>
-  <p>{{ p.summary }}</p>
-  <ul class="chips">{% for t in p.tags %}<li class="chip">{{ t }}</li>{% endfor %}</ul>
-  {% if p.links.length %}<p class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }} →</a>{% endfor %}</p>{% endif %}
+  <div class="janela-corpo">
+    <h3>{{ p.title }}</h3>
+    <p>{{ p.summary }}</p>
+    <ul class="tags">{% for t in p.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+    {% if p.links.length %}<p class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.label }} ↗</a>{% endfor %}</p>{% endif %}
+  </div>
 </article>
