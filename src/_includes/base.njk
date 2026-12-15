@@ -6,10 +6,20 @@
   <meta name="theme-color" content="#03050a">
   <title>{% if title %}{{ title }} · {% endif %}{{ site.title }}</title>
   <meta name="description" content="{{ description or site.description }}">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
   <meta property="og:title" content="{% if title %}{{ title }} · {% endif %}{{ site.title }}">
   <meta property="og:description" content="{{ description or site.description }}">
-  <meta property="og:image" content="{{ site.url }}{{ site.foto }}">
-  <meta property="og:type" content="website">
+  <meta property="og:image" content="{{ site.url }}{{ site.og }}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ site.name }}: segurança da informação, Fortinet, VPN e SD-WAN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{% if title %}{{ title }} · {% endif %}{{ site.title }}">
+  <meta name="twitter:description" content="{{ description or site.description }}">
+  <meta name="twitter:image" content="{{ site.url }}{{ site.og }}">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2303050a'/%3E%3Cpath d='M16 5l9 3v7c0 5.5-3.6 9.5-9 12-5.4-2.5-9-6.5-9-12V8z' fill='none' stroke='%233b82ff' stroke-width='2.4' stroke-linejoin='round'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="/assets/style.css">
 </head>

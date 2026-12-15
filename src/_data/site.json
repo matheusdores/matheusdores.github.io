@@ -1,8 +1,8 @@
 {
   "name": "Matheus Dôres",
-  "title": "Matheus Dôres | Segurança da Informação",
+  "title": "Matheus Dôres · Segurança da Informação",
   "tagline": "Network Security",
-  "description": "Matheus Dôres: profissional de segurança da informação com atuação em redes Fortinet, VPN, SD-WAN, monitoramento e análise de eventos de segurança. Certificado CCNA, NSE 4 e NSE 6.",
+  "description": "Fortinet, VPN, SD-WAN, monitoramento e análise de eventos de segurança. Certificado CCNA, NSE 4 e NSE 6.",
   "url": "https://matheusdores.github.io",
   "location": "Rio de Janeiro, RJ",
   "github": "https://github.com/matheusdores",
@@ -11,5 +11,6 @@
   "curriculo": "",
   "short": "matheus",
   "foto": "/assets/img/matheus.jpg",
-  "fotoHero": "/assets/img/matheus-hud.jpg"
+  "fotoHero": "/assets/img/matheus-hud.jpg",
+  "og": "/assets/img/og.jpg"
 }
