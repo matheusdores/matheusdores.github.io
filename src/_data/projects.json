@@ -1,5 +1,26 @@
 [
   {
+    "title": "Fortinet ATP Deployment Lab",
+    "category": "fortinet",
+    "featured": true,
+    "status": "Publicado no GitHub",
+    "summary": "Implantação de Advanced Threat Protection em FortiGate 7.4.3: IPS (WAN-DMZ e LAN-WAN com SSL deep inspection) e AMP (AV, detecção por IA, Virus Outbreak Prevention, CDR e FortiGate Cloud Sandbox). Inclui troubleshooting real de um Virtual IP em static NAT interceptando tráfego local, diagnosticado com diagnose debug flow.",
+    "tags": [
+      "FortiGate",
+      "IPS",
+      "AMP",
+      "FortiAnalyzer",
+      "Metasploit",
+      "Sandbox"
+    ],
+    "links": [
+      {
+        "label": "Repositório",
+        "url": "https://github.com/matheusdores/fortinet-atp-lab"
+      }
+    ]
+  },
+  {
     "title": "FortiGate HA Failover Lab",
     "category": "fortinet",
     "featured": true,
